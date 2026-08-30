@@ -1,0 +1,10 @@
+{
+  "name": "Remix Suvrexa Foods",
+  "description": "India\u0027s B2B Poultry Trade Platform connecting Farmers, Traders, Chicken Retailers, and Egg Sellers with real-time price discovery, verified listings, digital weighment, and trade execution.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
